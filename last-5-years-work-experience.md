@@ -1,4 +1,4 @@
-# active open source tester and contributor
+## active open source tester and contributor
 
 + ffmpeg, mpd , opus, flac, vorbis, icecast ...
 + improve linux kernel for many ARM socs boards ... 
@@ -7,13 +7,13 @@ check my github gitlab profiles taged as ## hyphop ##
 
 ## SOC experience 
 
-# openwrt
+### openwrt
 
-# hard kernel 
+## hard kernel 
 
 odroid c1 c2 
 
-# xunlong oranage pi 
+### xunlong oranage pi 
 
 work with H2+ H3 Soc's ()
 
@@ -31,7 +31,7 @@ work rk3399 soc
 + improve linux + uboot + dtb support for orange pi rk3399
 + create extreme small rescue system based on linux kernel uboot and busybox suitable for boot from any sources
 
-# miZy
+### miZy
 
 im create of miZy OS based on linux and other opensource softwares
 
