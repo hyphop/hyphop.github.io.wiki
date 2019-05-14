@@ -4,7 +4,7 @@
 + improve linux kernel for many ARM SoCs boards ... 
 
 check via google sources tagged by [##hyphop##](https://www.google.com/search?q=%23%23+hyphop+%23%23)
-or there https://hyphop.github.io
+or there https://hyphop.github.io or https://github.com/hyphop or 
 
 ## SoCs software developer experience 
 
