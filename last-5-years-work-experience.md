@@ -1,17 +1,23 @@
 ## active open source tester and contributor
 
 + ffmpeg, mpd , opus, flac, vorbis, icecast ...
-+ improve linux kernel for many ARM socs boards ... 
++ improve linux kernel for many ARM SoCs boards ... 
 
-check my github gitlab profiles taged as ## hyphop ##
+check via google sources tagged by ## hyphop ##
 
-## SOC experience 
+## SoCs software developer experience 
 
 ### openwrt
+
++ active developer for Atherous AR71xx/AR7240 MediaTek / Ralink - CPUs/SoCs, about 6 year
++ advanced and custom WiFi routers firmware builder, last 3 years
 
 ## hard kernel 
 
 odroid c1 c2 
+
++ testing compilation linux, uboot, and other open source apps for this boards  
++ make a simple firmware image write/reader/checker and many other shell scripts collection for this boards 
 
 ### xunlong oranage pi 
 
