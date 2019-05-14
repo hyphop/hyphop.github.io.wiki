@@ -4,6 +4,7 @@
 + improve linux kernel for many ARM SoCs boards ... 
 
 check via google sources tagged by [##hyphop##](https://www.google.com/search?q=%23%23+hyphop+%23%23)
+or there https://hyphop.github.io
 
 ## SoCs software developer experience 
 
@@ -25,7 +26,7 @@ work with H2+ H3 Soc's ()
 
 + active testing all boards
 + make improve Linux kernel support for all sunxi specific systems 
-+ make improve U-boot support - for spi flash and i2c display
++ make improve U-boot support - for spi flash, i2c display, FEL mode, advanced linux boot 
 + prepare fully spi flash support, im was a first who create workable linux for spi flash on sunxi boards
 + https://openwrt.org/toh/xunlong/orangepizero
 
